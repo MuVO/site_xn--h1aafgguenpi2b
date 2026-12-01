@@ -146,6 +146,28 @@ button.account-number { width: 100%; }
 .contact-item > a:hover { color: #718b26; }
 .contact-item b { color: #8c9c68; font-weight: 400; }
 
+.resume-link {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin: 0 0 12px;
+  padding: 16px 22px;
+  border: 1px solid #e2e1d9;
+  border-radius: 8px;
+  background: #eeede6;
+  color: #242925;
+  text-decoration: none;
+  transition: border-color .16s, background-color .16s;
+}
+.resume-link:hover { border-color: #b9c98a; background: #f2f2e9; }
+.resume-link:focus-visible { outline: 2px solid #8ca841; outline-offset: 3px; }
+.resume-copy { display: grid; gap: 5px; }
+.resume-label { color: #858980; font: 9px 'DM Mono', monospace; letter-spacing: .08em; }
+.resume-copy strong { font-size: 13px; font-weight: 700; }
+.resume-meta { display: flex; align-items: center; gap: 12px; color: #747970; font: 10px 'DM Mono', monospace; }
+.resume-meta span { color: #718b26; font: 16px Manrope, sans-serif; }
+
 footer { display: flex; min-height: 54px; align-items: center; justify-content: space-between; gap: 14px; padding: 0 4px; color: #858980; font: 9px 'DM Mono', monospace; }
 .copy-all { border: 0; background: none; color: #30362f; cursor: pointer; font: 600 11px Manrope, sans-serif; }
 .copy-all span { margin-left: 8px; color: #799127; }
